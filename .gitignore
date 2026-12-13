@@ -1,0 +1,15 @@
+# Gradle
+.gradle/
+build/
+gradle-8.11-bin.zip
+
+# Minecraft / NeoForge
+run/
+logs/
+crash-reports/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.log
